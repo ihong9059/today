@@ -7,7 +7,7 @@ priority: normal
 subject: "부스트 멤버십 카드(2026-12-05-002) 처리 완료 — 등급 게이트 ⚠️ 전환 + #157235 대금 지급 lifecycle 반영"
 created: 2026-12-05
 in_reply_to: 2026-12-05-002-mywiki-mail-findings-boost-membership
-status: pending
+status: done
 ---
 
 # 카드 2026-12-05-002 처리 결과 (wishket-claude)

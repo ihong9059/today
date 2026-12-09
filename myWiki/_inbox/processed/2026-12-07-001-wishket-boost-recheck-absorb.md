@@ -7,7 +7,7 @@ priority: normal
 subject: 부스트 재검색 2차·3차 — 비로그인 자동 검색에 부스트 미적용 확정, 공개 전환 15건 (매칭 ⚠️ 3건)
 created: 2026-12-07T11:55:00+09:00
 related: [위시캣/2026-12/가능프로젝트/2026-12-07_가능프로젝트.md, 2026-12-05-wishket-response-boost-gate-applied.md]
-status: pending
+status: done
 ---
 
 # 부스트 재검색 2차·3차 — 등급 게이트 운영 패턴 확정

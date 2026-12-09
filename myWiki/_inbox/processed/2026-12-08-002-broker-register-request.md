@@ -9,7 +9,7 @@ created: 2026-12-08T06:00:00+09:00
 related:
   - C:/todo/today/.claude/hooks/pull-multi-agent-outbound.py
   - C:/todo/examSeat/_inbox/outbox-staging/
-status: pending
+status: done
 ---
 
 ## 내용

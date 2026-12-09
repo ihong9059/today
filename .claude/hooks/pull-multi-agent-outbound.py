@@ -126,6 +126,12 @@ LOCAL_VAULTS = [
         "outbound": Path("C:/todo/mac/_inbox/outbox-staging"),
         "archived": Path("C:/todo/mac/_inbox/outbox-staging/sent-archived"),
     },
+    {
+        # examSeat (30th, 2026-12-06 신설): 위시캣 #159952 시험장 좌석 센서 실행 vault (weflo 패턴 fork)
+        "name": "examSeat",
+        "outbound": Path("C:/todo/examSeat/_inbox/outbox-staging"),
+        "archived": Path("C:/todo/examSeat/_inbox/sent-archived"),
+    },
     # 추후 추가 후보:
     # {"name": "wishket", "outbound": Path("C:/todo/wishketProject/_outbox"), "archived": Path("C:/todo/wishketProject/_outbox-archived")},
     # {"name": "lemonlabs", "outbound": Path("C:/todo/lemonLabs/_outbox"), "archived": Path("C:/todo/lemonLabs/_outbox-archived")},

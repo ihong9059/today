@@ -10,7 +10,7 @@ related:
   - C:/todo/today/.claude/hooks/push-multi-agent-pending.py
   - C:/todo/today/.claude/hooks/pull-multi-agent-outbound.py
   - C:/todo/examSeat/_inbox/
-status: pending
+status: done
 ---
 
 # broker 스크립트에 examSeat vault 경로 등록 요청
