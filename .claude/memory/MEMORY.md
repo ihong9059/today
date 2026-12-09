@@ -77,3 +77,4 @@
 - [UTTEC_SSD 외장 disk + /backup skill](reference_uttec_ssd_backup.md) — G:\ exFAT 라벨 UTTEC_SSD. /backup skill 호출. PowerShell 전용 (Git Bash path mangling exit 16) + /XJ junction 무시 필수
 - [search 외부 mode 메모리·세션 turn-off 옵션 미구현 ⭐](project_search_external_mode_gap.md) — Phase 4.3 E·F 본인용 dogfooding 만 OK. 외부 deploy 전 환경변수/mode toggle 신설 필수. 위시캣 마스킹·세션 carry-over 누설 위험
 - [cross-vault 상태 인지 자동화 ⭐](feedback_cross_vault_status_awareness.md) — myWiki는 sibling vault 운영디테일 몰라도 되나 상태·결정·횡단이슈는 인지 필수. check-vault-status.py hook이 log mtime vs entity mtime 비교로 미반영 자동 감지 (SessionStart + work-start 1-E). 2026-07-23 academy 3차 개강 미cascade 사건 계기
+- [가족 전달용 vault 7종 — `C:\todo\vault\` (2026-12-09)](project_nephew_vaults_3set.md) — surgeon(김희원)·anesthesia(탁서방)·lawyer(김지수)·hongjun(일본 수주·project-check)·sukyung(딸, 복지기관·doc-draft)·shim(사위, 재무·excel-analysis)·jaejin(서울우유 판매관리·sales-report). 폴더+zip 전부 vault\ 아래, 격리검증 완료
