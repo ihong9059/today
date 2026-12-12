@@ -70,6 +70,7 @@ LOCAL_VAULTS = {
     "jangminha-claude": Path("C:/todo/jangminha/_inbox/pending"),
     "hyj-claude": Path("C:/todo/hyj/_inbox/pending"),
     "examseat-claude": Path("C:/todo/examSeat/_inbox/pending"),
+    "psp-claude": Path("C:/todo/psp/_inbox/pending"),
 }
 
 

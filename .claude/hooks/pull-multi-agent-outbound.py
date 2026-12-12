@@ -132,6 +132,13 @@ LOCAL_VAULTS = [
         "outbound": Path("C:/todo/examSeat/_inbox/outbox-staging"),
         "archived": Path("C:/todo/examSeat/_inbox/sent-archived"),
     },
+    {
+        # psp (31st, 2026-12-13 신설): Project Solution Platform by AI 신사업 전략·실행 vault.
+        # psp-claude. standalone → broker 승격(12/13). 극비·로컬 전용. 전략 진행사항을 myWiki로 cascade.
+        "name": "psp",
+        "outbound": Path("C:/todo/psp/_inbox/outbox-staging"),
+        "archived": Path("C:/todo/psp/_inbox/sent-archived"),
+    },
     # 추후 추가 후보:
     # {"name": "wishket", "outbound": Path("C:/todo/wishketProject/_outbox"), "archived": Path("C:/todo/wishketProject/_outbox-archived")},
     # {"name": "lemonlabs", "outbound": Path("C:/todo/lemonLabs/_outbox"), "archived": Path("C:/todo/lemonLabs/_outbox-archived")},
