@@ -13,6 +13,12 @@ updated: 2026-12-13 (vault-birth+broker — **psp (31st) 신설 + standalone→b
 - 통신 규약: PSP 상태·결정·횡단이슈는 psp `_inbox/outbox-staging/`(to: mywiki-claude) 카드 → broker → myWiki pending → work-start 자동 흡수. staleness hook이 psp log.md vs psp.md 미반영 자동 감지.
 - 결정 대기 6건(psp `07_질문_인박스/`): 법인주체·투자규모·파일럿지역·수익분배율·지부모델·일본파트너.
 
+## [2026-12-13] infra | mac 직결 이더넷 복원 + PC 전체 백업 풀/증분 실증 ⭐
+- **mac 직결 이더넷 복원**: mac 유선=`ens9`·PC 이더넷 9 양쪽 IP 미할당 진단. mac NetworkManager가 수동 IP 삭제 → **NM 영구 프로파일 `direct-pc`**(ens9=169.254.225.107/16) 생성. PC측은 관리자권한 없어 기존 APIPA 169.254.225.106 유지. 직결 ~50MB/s(Tailscale 0.7MB/s의 ~70배).
+- **첫 풀 백업(L0)**: `run-backup-smart.sh`(GNU tar `--listed-incremental`) — 54폴더 43G 전부 ✅, ~1h45m. gzip -t·아카이브54=snar54·복구메타8종·MANIFEST 전검증 PASS. 세트=`myhome-lenovo-rolling`.
+- **증분 실증(2회차)**: today 14G→11M·변경없는폴더 4~8K·신규 psp vault 자동 L0 236K 편입·로컬52=SSD 완전일치 = "변경·추가분만 백업" 확인.
+- 병목=`today/.git`(5.3G) 매회 재스캔(제외 가능, origin에 있음) / PC APIPA 재부팅 변동 주의 → 메모리 [[reference_mac_full_backup]] 반영. (인프라 세션, wiki 콘텐츠 무변경)
+
 ## [2026-12-10] 2차 cascade | vault staleness 12월 3차분 4건 전부 해소 (livecow·idaenc·academy·locker — log 직접 대조)
 
 - ⭐⭐ **livecow(12-05~12-09)**: V5.2.0 양산 펌웨어 확정(V5.1.2 폐기) → 5대 벤치 3관문 전수 합격(버전스탬프 0x0520·홀 5/5·분압비 0.5 실효) = **양산 gate 통과·95대 진행 가능** → 27h 연속관찰 전수합격(99.4~100%·재부팅 0·6441 열세=배치 문제 해소·D패킷=디버그 전용 판명) → flash 불가 1대 확정(AC1F09FFFE2F6448·순번93)·불량 통보 PDF 발행. 비노우 회신 2건 대기.
