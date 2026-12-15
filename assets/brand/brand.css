@@ -1,0 +1,14 @@
+/* UTTEC 브랜드 색상 시스템 — 웹/HTML 문서 공용.
+   원본: psp/09_브랜드_로고/UTTEC_브랜드가이드_심서방전달.html
+   사용: 문서 <style>에 이 파일 내용 복사 또는 <link>. 색은 var(--uttec-*)로 참조. */
+:root{
+  --uttec-ink:  #0E2A47;  /* UTTEC 기본 네이비 */
+  --uttec-psp:  #2563EB;  /* PSP 블루 */
+  --uttec-edu:  #059669;  /* EDU 그린 */
+  --uttec-auto: #EA580C;  /* AUTO 앰버 */
+  --uttec-line: #D7DEE6;  /* 구분선 그레이 */
+}
+/* 로고 래퍼 — 최소 가로 120px 유지, 주변 여백 확보 */
+.uttec-logo{display:inline-flex;align-items:center;min-width:120px;}
+.uttec-logo svg{height:34px;width:auto;}
+.uttec-brandbar{display:flex;align-items:center;gap:12px;}

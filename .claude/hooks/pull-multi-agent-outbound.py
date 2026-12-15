@@ -139,6 +139,13 @@ LOCAL_VAULTS = [
         "outbound": Path("C:/todo/psp/_inbox/outbox-staging"),
         "archived": Path("C:/todo/psp/_inbox/sent-archived"),
     },
+    {
+        # gigaRF (32nd, 2026-12-11 신설): 위시캣 #158606 해상 탄착점·공중기폭고도 영상계측 SW 실행 vault.
+        # gigarf-claude. Tier 3 첫 실진행(9,800만/9개월+). 방산 보안 특례 — 로컬 repo만(원격 push 금지).
+        "name": "gigaRF",
+        "outbound": Path("C:/todo/gigaRF/_inbox/outbox-staging"),
+        "archived": Path("C:/todo/gigaRF/_inbox/sent-archived"),
+    },
     # 추후 추가 후보:
     # {"name": "wishket", "outbound": Path("C:/todo/wishketProject/_outbox"), "archived": Path("C:/todo/wishketProject/_outbox-archived")},
     # {"name": "lemonlabs", "outbound": Path("C:/todo/lemonLabs/_outbox"), "archived": Path("C:/todo/lemonLabs/_outbox-archived")},

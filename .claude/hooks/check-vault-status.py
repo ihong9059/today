@@ -36,6 +36,7 @@ VAULT_MAP = {
     "weflo":         "weflo.md",
     "locker":        "locker.md",
     "psp":           "psp.md",
+    "gigaRF":        "gigarf.md",
 }
 
 # entity가 vault보다 최소 이 일수 이상 뒤처져야 경고 (당일 노이즈 억제)

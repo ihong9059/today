@@ -20,6 +20,13 @@ HERE   = os.path.dirname(os.path.abspath(__file__))
 LEDGER = r"C:\todo\today\myWiki\second-brain\entities\견적대장.md"
 CHROME = r"C:\Program Files\Google\Chrome\Application\chrome.exe"
 
+# ── UTTEC 브랜드 로고 (단일 소스: C:/todo/today/assets/brand/, 가이드 2026-12-14) ──
+# 레몬형 심볼 + UTTEC 워드마크(네이비). 전 견적서 헤더 공통. 색/형태 임의 변경 금지.
+LOGO_SVG = ('<svg width="58" height="40" viewBox="0 0 140 96" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="UTTEC">'
+            '<path d="M8 48 C8 14 132 14 132 48 C132 82 8 82 8 48 Z" fill="#0E2A47"/>'
+            '<text x="70" y="55" text-anchor="middle" font-family="Montserrat, Arial, sans-serif"'
+            ' font-size="22" font-weight="800" letter-spacing="1.5" fill="#FFFFFF">UTTEC</text></svg>')
+
 # ── 공유 스타일 (LiveCow 검증본) ──────────────────────────────
 STYLE = """
 :root{--ink:#1a2230;--sub:#4a5568;--line:#d8dee9;--soft:#eef2f7;--accent:__ACCENT__;--accent2:__ACCENT2__;--warn:#b45309;--danger:#b3261e;--ok:#166534;}
@@ -42,6 +49,10 @@ td.c,th.c{text-align:center;} td.num{text-align:right;font-variant-numeric:tabul
 tr.sub td{background:#f4f8f8;} tr.hi td{background:#e8f4f4;}
 tr.hi td b,tr.sub td b{color:var(--accent);}
 .rank{display:inline-block;background:var(--accent);color:#fff;font-size:8pt;font-weight:700;padding:2px 8px;border-radius:20px;}
+.brandbar{display:flex;align-items:center;gap:10px;margin-bottom:10px;}
+.brandbar svg{height:40px;width:auto;display:block;}
+.brandbar .co{font-size:8.5pt;color:var(--sub);line-height:1.35;}
+.brandbar .co b{color:var(--accent);font-size:9.5pt;}
 .head{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:3px solid var(--accent);padding-bottom:12px;margin-bottom:4px;}
 .head .t .kick{letter-spacing:2px;color:var(--accent2);font-weight:700;font-size:8.5pt;}
 .head .t h1{font-size:23pt;font-weight:800;margin:5px 0 2px;}
@@ -124,6 +135,10 @@ def build_html(spec, company, no, date):
     total_label = spec.get("total_label", "견적 합계 <small>(부가세 별도)</small>")
     pages = spec["pages"]
     page1_top = f"""
+  <div class="brandbar">
+    {LOGO_SVG}
+    <div class="co"><b>{company["상호"]}</b><br>IoT &amp; Wireless Sensor Network Solution</div>
+  </div>
   <div class="head">
     <div class="t">
       <div class="kick">{spec.get("kicker","QUOTATION")}</div>

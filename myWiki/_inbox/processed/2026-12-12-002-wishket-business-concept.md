@@ -9,7 +9,7 @@ created: 2026-12-12T11:00:00+0900
 related:
   - wishketProject/사업기획/project-solution-platform-by-ai_사업개요서_v2.html
   - wishketProject/second-brain/log.md
-status: pending
+status: done
 ---
 
 # 신규 사업 구상 "Project Solution Platform by AI" 사업개요서 제작

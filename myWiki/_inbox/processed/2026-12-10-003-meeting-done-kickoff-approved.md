@@ -9,7 +9,7 @@ created: 2026-12-10T14:30:00+09:00
 related:
   - examSeat/고객_클라이언트/2026-12-10_클라이언트_방문미팅_기록.md
   - examSeat/계약_요구정의서/2026-12-11_미팅_설명자료.html
-status: pending
+status: done
 ---
 
 ## 내용

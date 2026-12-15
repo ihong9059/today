@@ -9,7 +9,7 @@ created: 2026-12-11T18:00:00+09:00
 related:
   - wishketProject/위시캣/2026-12-12_프로젝트158606_대면미팅준비/
   - wishketProject/작업보고서/2026-12-11.md
-status: pending
+status: done
 ---
 
 # #158606 대면 미팅 완료 (12-11)
