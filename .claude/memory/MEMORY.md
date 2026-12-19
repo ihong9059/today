@@ -22,7 +22,7 @@
 - [삼환전기 = 오래된 거래 조명회사](reference_samhwan_electric.md) — LoRa 조명제어 영업 리드 유입 채널. 2026-07-23 광안 지역주택조합 보안등 디밍제어 문의 → DWG CAD 판독 완료(심의본=유선 0-10V 디밍 경쟁스펙, 보안등 41등/6회로), 회신 대기
 - [DWG 도면 판독 = ODA File Converter](reference_dwg_read_oda.md) — `C:\todo\tools\oda\ODAFileConverter.exe`(admin 없이 msiexec /a 추출) + ezdxf odafc. aspose 무료판·strings 직접추출은 막다른 길
 - [신사업 트랙 보류 (2026-06-06~) ⭐](project_menugenie_paused.md) — 사용자 명시 "당분간 중단, 거론 금지". carry/제안/거론 일체 금지. 재개 시점은 사용자가 명시적으로 통지
-- [한국기계 교육 트랙 보류 (2026-06-06~) ⭐](project_hankook_machinery_edu_paused.md) — 사용자 명시 "당분가 중지". carry/제안/거론 일체 금지. IDE 파일 열림도 trigger 아님
+- [한국기계 AI 교육 트랙 (재개 2026-12-19) ⭐](project_hankook_machinery_edu_paused.md) — 2026-06-06 보류 해제. 기계설계 엔지니어 대상 AI활용 신규 커리큘럼 = uttec-academy 소관(자료 전달 완료). 핵심 제약=고유기술 외부노출 방어(마스킹·온디바이스)
 - [사용자 전화번호 — 010-2401-9059 ⭐](reference_user_phone.md) — ihong9059와 끝자리 매칭. 동아정밀 build_pptx.py에 010-7186-2452 잘못 박제 carry 사건 박제, 재발 방지
 - [사용자 식별 정보 임의 생성 금지 ⭐](feedback_no_fabricated_user_data.md) — 전화·주소·계좌 등 메모리에 없으면 placeholder 또는 사용자 확인 prompt. plausible 데이터 환각 금지
 - [위시캣 회사명 금지](feedback_wishket_no_company_name.md) — 지원서에 UTTEC/유티즘 등 회사명 노출 시 페널티, 마스킹 필수

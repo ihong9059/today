@@ -1,17 +1,24 @@
 ---
-name: 한국기계 AI 교육 트랙 보류 (2026-06-06~)
-description: 사용자 지시로 한국기계 AI 교육 트랙(demo 계획 수립·교재·시나리오·PPTX 등) 당분간 거론 금지. 재개 시점은 사용자 명시 통지까지
-type: project
+name: 한국기계 AI 교육 트랙 (재개 2026-12-19)
+description: 2026-06-06 보류됐던 한국기계 AI 교육 트랙이 2026-12-19 사용자 명시 지시로 재개 — uttec-academy에서 기계설계 엔지니어 대상 AI활용 신규 커리큘럼 설계 진행
+metadata:
+  type: project
 originSessionId: b70fa337-bca6-4689-a4b4-60237c72dd19
 ---
-2026-06-06 사용자 명시 지시: "한국기계 교육도 당분가 중지 합니다. 다시 진행하게되면 알려 드립니다." (MenuGenie 보류와 동일 세션 연속 지시)
+**2026-12-19 재개** (사용자 명시 지시): "한국기계 관련 folder를 uttec-academy가 인식하도록 자료를 정리해 전달. 그곳에서 새 교육 커리큘럼을 만들어 **기계설계하는 사람들이 AI를 잘 활용하도록** 교육을 진행한다." → 2026-06-06 보류("당분간 중지, 거론 금지") 해제.
 
-**Why**: 사용자가 우선순위·진행 여부를 재검토 중. Claude가 carry로 계속 노출하면 의사결정 노이즈가 되고 보류 의지를 거스름.
+**현 상태**: mywiki가 한국기계 자료를 uttec-academy로 정리·전달 완료. 신규 커리큘럼 설계는 **uttec-academy-claude 소관**.
 
-**How to apply**:
-- work-start 통합 todo 테이블에 한국기계 교육 행을 신규로 추가하지 않음 (기존 carry는 `⏸️ 보류` 마킹만 유지, 본문 제목에서 "한국기계" 문자열도 가급적 제거하여 노출 최소화)
-- /work-end, /work-start, 작업 제안, "다음 할일" 답변, 결정 39 위시캣 미팅 자료 SOP 재적용 후보 검토 등 모든 맥락에서 한국기계 교육 트랙 거론 금지
-- 기존 자산(`aiHardStudy/중소기업교육/ai공장자동화/`, 교재·PPTX·MP4·HTML·PDF·빌드 스크립트 4종)은 보존. 단 능동 갱신·확장·다음 demo 계획 제안 금지
-- 결정 39 (위시캣 SOP 적용 2번째 사례)·전화번호 환각 차단 메모리 박제 등 부수 자산은 별개로 유지
-- 재개 트리거: 사용자가 명시적으로 "한국기계 교육 재개", "한국기계 demo 진행", "한국기계" 등 키워드 + 진행 의사 표현 시에만 보류 해제
-- 보류 기간 동안 IDE 파일 열림(`aiStudy/한국기계교육/exam_prompt.txt` 등) 신호도 자동 trigger로 해석하지 않음 — 사용자 명시 지시만 trigger
+**전달물** (`C:\todo\uttec-academy\프로그램\한국기계_기계설계_AI활용\`):
+- `00_교육기획_오리엔테이션.md` (mywiki 작성 인계 문서)
+- `참고_한국기계_업무효율화/` (46파일 — `today\smartFactory\업무효율화\한국기계\` 복사본: 제품 8·공정 6·사례 3·기술문서·템플릿·db/조달·CLAUDE.md)
+- `참고_기존_AI교육제안_2026-06/` (문서 7종 — `today\aiStudy\한국기계교육\`의 커리큘럼.md·시나리오·제안 PPTX 등. 무거운 mp3/mp4/png/빌드스크립트는 원본 유지)
+- handoff 카드: `uttec-academy\_inbox\pending\2026-12-19-001-hankook-machinery-design-ai-course.md`
+
+**핵심 제약 (승계 필수)**:
+- 한국기계 최대 우려 = 회사 고유기술 외부 노출 → **보안 4중 방어**(마스킹 SOP·On-Device Ollama·사내 격리·zero-retention)가 설계 1순위. 기계설계 자료(도면·공정비법·BOM) 특히 민감.
+- 3대 목적 = 업무효율·기술 확보/정리·비전 구축. 대상은 **기계설계 엔지니어**(선행 2026-06 커리큘럼의 "임직원 일반"과 다름 — 베이스로만 사용, 답습 금지).
+
+**관련 자산 위치** (한국기계 검색 시): `today\smartFactory\업무효율화\한국기계\` / `today\aiStudy\한국기계교육\`(30MB 데모 일체) / `factory\business\한국기계자산\`(동일 도메인 base 중복) / `factory\company\한국\한국기계\`. 회사 = (주)한국기계엔지니어링(HANKOOK P.M ENG, 1985, topcrusher.co.kr, 분쇄·분급·혼합·건조·이송 장비).
+
+**How to apply**: 재개 상태이므로 거론 억제 해제. 진행·설계 디테일은 [[project_jang_minha_intern]] 등과 달리 uttec-academy vault 소관(mywiki는 상태·사업영향만 cascade). 보류 당시의 기존 자산(`aiHardStudy/중소기업교육/ai공장자동화/` 등) 보존 원칙은 유지. 연관 = [[project_active_track_status]].
