@@ -41,6 +41,7 @@
 - [UTTEC 보드 명칭](feedback_uttec_board_naming.md) — aiHardStudy 내 ESP32 보드 → UTTEC 보드로 명칭 통일
 - [작업보고서 숫자 첫칼럼 보조테이블 금지 🚨](feedback_report_numeric_table_notion_pollution.md) — notion-sync가 파일 전체의 `| 정수 |` 행을 todo로 오인 → Notion 오염. 보조표는 ①②③/불릿 사용. 10/25 재편표 2건 오염·복구 박제
 - [할일 Notion 동기화 — 단방향](feedback_todo_notion_sync.md) — **생성=작업보고서 source / 완료=Notion source**. Claude는 작업보고서 ⬜→✅ 임의 변경 절대 금지. Notion에서 사용자 체크 시에만 작업보고서 ✅ 전파
+- [일정은 할일에도 함께 추가](feedback_calendar_also_to_todo.md) — /일정 스킬 등록 시 Notion Calendar(일정 DB)+할일(작업보고서→Notion) 두 곳 모두. SKILL.md §2.5 박제. Notion Calendar 앱=Google Cal+연결된 Notion DB 표시(일정 DB 연결 완료 2026-12-21)
 - [myWiki 반영 필수](feedback_mywiki_sync.md) — 작업 중/종료 시 myWiki second-brain에 반드시 반영, 누락 금지
 - [myWiki = main vault ⭐](feedback_mywiki_main_vault_role.md) — 5-vault hub. mywiki-claude는 다른 vault 문제·결정·진단 능동 주도 (카드 발송·진단·cascade). "할까요?" 묻기 최소화, 사용자 결단 필요 항목만 보고
 - [cross-vault 결함 → 즉시 오늘 할일 ⭐](feedback_cross_vault_to_todo.md) — 외부 vault 진단·문제 발견 시 메모리·log만으로 끝내지 말고 작업보고서 todo 추가 + Notion sync까지 완결. 사용자 업무 = main vault 상황 기반
