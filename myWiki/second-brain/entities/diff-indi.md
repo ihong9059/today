@@ -2,7 +2,7 @@
 title: diff-indi — 위시캣 #160096 STM32 차이값 계측기 실행 vault
 type: entity
 created: 2026-12-23
-updated: 2026-12-23 (신설 — wishket 카드 `2026-12-23-001` 흡수: #160096 수주 확정(240만=FW180+PC60/60일, Tier 1)에 따른 실행 vault 분리. locker·livecow 경량 패턴, wishket-claude가 vault 셋업·자료 이관 완료)
+updated: 2026-12-23 2차 (클라이언트 실체 **삼회산업 손창우** 사용자 확정 — 정회성(hea44442002)은 위시캣 계정 표기, 연락처 010-9305-8613. diff-indi CLAUDE.md 단일화 완료) / 1차 (신설 — wishket 카드 `2026-12-23-001` 흡수: #160096 수주 확정(240만=FW180+PC60/60일, Tier 1)에 따른 실행 vault 분리. locker·livecow 경량 패턴, wishket-claude가 vault 셋업·자료 이관 완료)
 tags: [vault, delivery, 위시캣, 160096, STM32, AD7714, UC1608, RS485, 계측기, NDA, 경량vault]
 links: [위시캣활동, vault-registry, ai-direction, locker, livecow]
 ---
@@ -17,7 +17,7 @@ links: [위시캣활동, vault-registry, ai-direction, locker, livecow]
 
 - **용도**: 원자력 취수구 수위차 측정 + 이물질 제거설비(Trash Rack) 구동 신호. 향후 압력 등 확장 → 장기 파트너십 여지.
 - **구성**: HW는 클라이언트 설계 완료 → **FW + LCD UI + PC 모니터링 수탁**. A·B 2채널(4~20mA/±5V) → **AD7714 24bit Σ-Δ ADC** → DIFF 연산 → **UC1608 LCD**(4-wire SPI) 3열 + 4키 설정 + MCP4822 DAC 4~20mA 3출력 + 74HC595 8릴레이 + RS-485(SN65HVD11) CSV. MCU = **STM32F051C8T6**(M0·64KB Flash·**8KB RAM**·FPU무).
-- **클라이언트**: ⚠️ 확인 필요 — 미팅 개요 = 정회성(hea44442002) vs 12-22 로그 = 삼회산업 손창우. 계약 체결 전 실체 확인(사용자).
+- **클라이언트**: ✅ **삼회산업 손창우** (2026-12-23 사용자 확정). 위시캣 계정 표기 = 정회성(hea44442002), 연락처 = 010-9305-8613(12-22 미팅 발신 번호). 계약서·세금계산서 명의는 체결 시 삼회산업 기준 재확인.
 
 ## vault 셋업 (2026-12-23, wishket-claude)
 
