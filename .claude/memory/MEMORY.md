@@ -18,6 +18,7 @@
 - [전달물은 end-to-end 실측 검증 🚨](feedback_verify_deliverable_end_to_end.md) — 인계·설치물 "구조 같으니 되겠지" 가정 금지. 실제 실행(격리 clone/zip 해제본에서 재현)으로 확인 후 완성 선언. 숨김 `.claude` 누락=git archive/7-Zip 패키징. 8/14 livecow-cost-kit skill 미검증 인계로 신뢰 훼손 박제
 - [livecow-cost-kit — 홍광삼 인계 원가작업실](reference_livecow_cost_kit.md) — `C:\todo\livecow-cost-kit` 전달용 독립형 vault(2026-08-14). 홍광삼(관리팀장, ≠홍광선 대표)에게 livecow #156763 차기모델 PCB ASS'Y 판가 산출 인계. 방법론 6단계(EasyEDA·LCSC·JLCPCB) + Cow-Ver70/통합IC BOM 이관. NDA(BNOW/CBNU) 공개push 금지
 - [HTML→PDF는 로컬 폰트 (Type3 0) 🚨](feedback_pdf_local_font_no_type3.md) — 웹폰트 @import 금지·맑은고딕 사용. 웹폰트/이모지/그라디언트텍스트=Type3=PDF.js 렌더오류. fitz로 Type3 0 검증. PPTX→PDF=PowerPoint COM. 동영상=scenes→PNG+edge-tts+ffmpeg
+- [삼회산업 손창우 — #160096 diff-indi 클라이언트 ⭐](reference_samhoe_sohnchangwoo_160096.md) — 010-9305-8613, 위시캣 계정 표기 `정회성` 혼동 금지, 수주 240만
 - [Ponet (조대홍 사장) SSH 연결 ⭐](reference_ponet_ssh.md) — 본 PC alias: `ssh ponet` (회사 desktop 100.108.118.44, pw `Ponet1234!`) + `ssh joNotebook` (조대홍 노트북 100.99.53.24, 키 인증). 잊어버리면 알려드릴 것
 - [Telegram 봇 chat_id](reference_telegram_bot_chatid.md) — `@uttec_n8n_telegram_bot`, 본인 private chat_id=`8401184088`. Token은 n8n 암호화 저장(평문 없음). 단일출처 = ubuntu n8nUttec vault
 - [삼환전기 = 오래된 거래 조명회사](reference_samhwan_electric.md) — LoRa 조명제어 영업 리드 유입 채널. 2026-07-23 광안 지역주택조합 보안등 디밍제어 문의 → DWG CAD 판독 완료(심의본=유선 0-10V 디밍 경쟁스펙, 보안등 41등/6회로), 회신 대기
