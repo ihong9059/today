@@ -737,3 +737,75 @@ ssh mac에 접속하고, 그곳에서 진행된 사항을 관리하고 처리하
 [2026-12-23 22:26:18 | today]
 네, 확인 감사합니다. 계약을 했으니, 앞으로 연락할일이 많껬군요. 박제해주세요. 수고했읍니다. /work-end 진행해주세요.
 ------------------------------------------------------------
+[2026-12-23 22:28:46 | today]
+수고했어요.
+------------------------------------------------------------
+[2026-12-25 04:55:39 | today]
+/work-start
+------------------------------------------------------------
+[2026-12-25 05:02:54 | today]
+현재 usb에 sd card가 연결되어있읍니다. 그런데 rpi4에 연결하면 ethernet등 network이 연결이 안되는데, 그 상황을 확인할수있나요?
+------------------------------------------------------------
+[2026-12-25 05:21:26 | today]
+<task-notification>
+<task-id>beqgd1jje</task-id>
+<tool-use-id>toolu_01N8tYL9ZkC3HLNz7HFWxWJp</tool-use-id>
+<output-file>C:\Users\lenovo\AppData\Local\Temp\claude\C--todo-today\b32565a9-03ba-4a2e-b080-09e2cc6bcfe1\tasks\beqgd1jje.output</output-file>
+<status>completed</status>
+<summary>Background command "usbipd attach 대상이 될 WSL 인스턴스를 백그라운드로 기동" completed (exit code 0)</summary>
+</task-notification>
+------------------------------------------------------------
+[2026-12-25 05:21:35 | today]
+현재 기존(내 집)에 연결에서 이동하여 회사에서 연결하는데, ethernet이 연결이 안되고 tailscale도 연결이 안됩니다. 이를 중심으로 다시 확인해 주세요.
+------------------------------------------------------------
+[2026-12-25 05:30:37 | today]
+이제 확인해 주세요. 192.168.1.1 hub에 연결했어요.
+------------------------------------------------------------
+[2026-12-25 05:34:27 | today]
+<task-notification>
+<task-id>bj8j4tnlm</task-id>
+<tool-use-id>toolu_014YoYikTt12UvN3kj4SMrx9</tool-use-id>
+<output-file>C:\Users\lenovo\AppData\Local\Temp\claude\C--todo-today\b32565a9-03ba-4a2e-b080-09e2cc6bcfe1\tasks\bj8j4tnlm.output</output-file>
+<status>completed</status>
+<summary>Background command "attach 대상 WSL 인스턴스 백그라운드 기동" completed (exit code 0)</summary>
+</task-notification>
+------------------------------------------------------------
+[2026-12-25 05:34:40 | today]
+해당 sd card를 다시 연결할테니, wifi(192.168.1.1, ssid: uttec1, pw: a123456789)로 접속해서 ethernet의 상태를 확인해주세요. ethernet의 led가 깝빡이지 않아요.
+------------------------------------------------------------
+[2026-12-25 05:37:19 | today]
+[Image #1] 이것은 무시해도 되나요?
+------------------------------------------------------------
+[2026-12-25 05:39:00 | today]
+이 pc도 uttec1에 접속해서 다시 reboot한 rpi4와 접속해서 확인해 주세요.
+------------------------------------------------------------
+[2026-12-25 05:46:08 | today]
+<task-notification>
+<task-id>b7fwaic4a</task-id>
+<tool-use-id>toolu_01QPawik85jczp2zDGac1YM2</tool-use-id>
+<output-file>C:\Users\lenovo\AppData\Local\Temp\claude\C--todo-today\b32565a9-03ba-4a2e-b080-09e2cc6bcfe1\tasks\b7fwaic4a.output</output-file>
+<status>completed</status>
+<summary>Background command "attach 대상 WSL 인스턴스 백그라운드 기동" completed (exit code 0)</summary>
+</task-notification>
+------------------------------------------------------------
+[2026-12-25 05:53:36 | today]
+현재 sd를 rpi4의 no desktop os로 설치해서 연결했읍니다. wifi는 uttec1으로 설정했읍니다. wifi연결을 확인해주세요.
+------------------------------------------------------------
+[2026-12-25 06:00:31 | today]
+다시 확인해주세요.
+------------------------------------------------------------
+[2026-12-25 06:04:12 | today]
+네, usb 전원 cable의 문제였읍니다. 이제 tailscale을 설치해주시고, tailscale의 name을 my-rpi4로 해주세요. 100.79.131.18 가 기존것이었는데, 동일하게 할수있나요?
+------------------------------------------------------------
+[2026-12-25 06:08:07 | today]
+ssh 접속은 id: uttec, pw: uttec입니다. 모두 설치해주세요.
+------------------------------------------------------------
+[2026-12-25 06:13:02 | today]
+name을 my-rpi4-1에서 my-rpi4로 바꾸었읍니다. 확인해주세요.
+------------------------------------------------------------
+[2026-12-25 06:14:51 | today]
+이제 완료합니다. 수고헸어요. /work-end 진행해주세요.
+------------------------------------------------------------
+[2026-12-25 06:16:19 | today]
+rpi4를 제거했읍니다.
+------------------------------------------------------------
