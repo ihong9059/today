@@ -4,7 +4,9 @@ description: 정기 백업 외장 disk 사양 + skill 호출 방법
 type: reference
 originSessionId: d8f1303f-55e6-48a2-804d-d4ee83e0dda1
 ---
-**외장 disk**: SanDisk Portable SSD 1TB, 라벨 `UTTEC_SSD`, exFAT, 마운트 `G:\` (Windows·Ubuntu 5.4+ 양방향)
+**외장 disk**: SanDisk Portable SSD 1TB, 라벨 `UTTEC_SSD`, exFAT (Windows·Ubuntu 5.4+ 양방향)
+
+🚨 **2026-12-26부로 RPi5(192.168.0.32)에 상주 이전** — RPi5 Docker 운영 디스크 겸 dev ext4 이미지 호스트가 됨([[rpi5-docker-on-ssd]]). `/backup`(G:\) 용도로 쓰려면 RPi5에서 분리 필요 → Docker 컨테이너 4종이 멈추므로 **분리 전 사용자 확인 필수**. 백업용 SSD 별도 마련 검토 중.
 
 **Skill**: `/backup` — `C:\todo\today` → `G:\today_backup_YYYY-MM-DD` (robocopy /E /MT:32 /XJ /NFL /NDL, incremental)
 

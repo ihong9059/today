@@ -3,7 +3,7 @@ title: gigaRF — 위시캣 #158606 해상 영상계측 SW 실행 vault (32nd)
 type: entity
 entity: 수주delivery/vault
 created: 2026-12-15
-updated: 2026-12-15 (신설 — _inbox 2장 흡수(wishket `2026-12-11-002` done + `2026-12-11-003` request): 12-11 기가알에프 본사 대면 미팅 완료(12/12 예정 하루 앞당김)·사용자 "우선 계약을 진행합니다" 선언 → **Tier 3 첫 실진행 vault 졸업**(examSeat/weflo 패턴 3번째). broker 양방향 등록·VAULT_MAP 등재 완료. 방산 보안 특례=로컬 repo만)
+updated: 2026-12-27 (ack `2026-12-26-002` 흡수 — **설비준비 상세분석 트랙 개시 + 소유권 gigarf vault 확정**: 12-26 today 세션 진행분(00 통제소 분석·비가역 5건·AGX 대안검토·**UT-ICD-001 v0.1** 토픽 21종·ROS2/Zenoh 도입근거 설명서) handoff 카드로 이관 → gigarf 흡수 완료(결정 10=Downloads 사본 이중수정 금지·entities 2종 신설·gaps G27). 이후 설비준비·ICD는 gigarf vault 전담, 01 고속카메라부터 진행 중. 물리 인프라=ubuntu-test(100.105.248.27)+RPi5+mac 3노드 zenoh 랩 가동) / 이전 2026-12-15 (신설 — _inbox 2장 흡수(wishket `2026-12-11-002` done + `2026-12-11-003` request): 12-11 기가알에프 본사 대면 미팅 완료(12/12 예정 하루 앞당김)·사용자 "우선 계약을 진행합니다" 선언 → **Tier 3 첫 실진행 vault 졸업**(examSeat/weflo 패턴 3번째). broker 양방향 등록·VAULT_MAP 등재 완료. 방산 보안 특례=로컬 repo만)
 tags: [실행vault, 위시캣, 158606, 방산, 영상계측, FOS, HOB, USV, 기가알에프, Tier3, gigarf-claude, 보안특례]
 links: [위시캣활동, vault-registry, examseat, weflo, psp, ai-direction, 양산제품]
 classification: 대외비(방산)
