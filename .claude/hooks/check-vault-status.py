@@ -37,6 +37,8 @@ VAULT_MAP = {
     "locker":        "locker.md",
     "psp":           "psp.md",
     "gigaRF":        "gigarf.md",
+    # 경량 실행 vault (Tier 1, SELF_ID·broker 없음) — 카드 채널 부재라 본 감시가 유일한 자동 인지 채널
+    "diff-indi":     "diff-indi.md",
 }
 
 # entity가 vault보다 최소 이 일수 이상 뒤처져야 경고 (당일 노이즈 억제)
