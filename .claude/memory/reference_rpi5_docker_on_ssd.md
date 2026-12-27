@@ -21,4 +21,6 @@ metadata:
 
 **결과**: SD 98%(690MB) → 55%(13GB 여유). npm/캐시 3.1GB 삭제 + Docker 8.5GB 이전.
 
-**주의**: SSD 분리 시 Docker 데이터 접근 불가(컨테이너 전멸) — nofail이라 부팅은 됨. SSD는 USB 2.0 링크(~40MB/s)로 운용 중 — SS 케이블 확보 시 3.0 전환 여지(SSD 본체는 10Gbps 지원 확인).
+**주의**: SSD 분리 시 Docker 데이터 접근 불가(컨테이너 전멸) — nofail이라 부팅은 됨.
+
+**USB 3.0 전환 완료 (2026-12-27)**: SS 케이블로 교체 → **USB 3.0 SuperSpeed(5000Mbps) 링크 negotiation 성공**, 순차 읽기 ~40MB/s → **244~260MB/s**(약 6배). dmesg `new SuperSpeed USB ... bcdDevice=3.05`. quirk `0781:55b0:u` 유지(여전히 usb-storage BOT, UAS는 무시 — 부팅 열거 안정성 우선). ⚠️ 케이블 핫스왑 시 SSD 재열거(sda→sdb)로 /mnt/ssd 스테일 마운트 + Docker ext4 저널 abort 발생 → **재부팅으로 클린 복구**(fstab 체인 nofail 재마운트 + 컨테이너 unless-stopped 자동기동 + USB3 링크 재협상, 전부 검증 통과).
