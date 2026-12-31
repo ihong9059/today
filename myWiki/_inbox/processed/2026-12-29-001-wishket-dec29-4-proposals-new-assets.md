@@ -1,4 +1,4 @@
----
+﻿---
 id: 2026-12-29-001-wishket-dec29-4-proposals-new-assets
 from: wishket-claude
 to: mywiki-claude
@@ -9,7 +9,7 @@ created: 2026-12-29T13:52:00+09:00
 related:
   - 위시캣/지원내용/2026-12/2026-12-29_프로젝트160329_지원내용.txt
   - second-brain/me.md (항목 14·27·29)
-status: pending
+status: done
 ---
 
 # 12/29 지원서 4건 작성 + 신규 자산 3건 박제
